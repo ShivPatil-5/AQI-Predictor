@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Generated native folders (only appear if you run prebuild)
+/android
+/ios
+
+# Secrets and signing keys
+.env
+.env*.local
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# Logs and caches
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.metro-health-check*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python (for your ML model folder, if you add one)
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Large data files (remove this line if your guide wants the dataset in the repo)
+*.csv
